@@ -4,6 +4,9 @@ A full-stack study and site management dashboard for tracking studies, sites, ex
 
 [Live Demo](https://site-network-management-1.onrender.com) • [API](https://site-network-management.onrender.com) • [GitHub](https://github.com/Bokka-kartik/Site-Network-Management)
 
+**[Open interactive walkthrough](docs/architecture/walkthrough.html)** · Follow an examiner assignment from the Sites page to its relationship records.
+On GitHub, select **Download raw file** (the down arrow), open the saved HTML in your browser and press **Play**. From a checkout, open `docs/architecture/walkthrough.html` directly. It runs offline.
+
 ## Overview
 
 This project is a learning-focused full-stack app built to manage the operational relationships between studies, sites, and examiners. It centralizes records for:
@@ -42,11 +45,13 @@ The frontend queries the GraphQL API, sends JWTs in the Authorization header, an
 
 The Sites page uses one GraphQL mutation for two actions. Adding an examiner to a site creates a site membership. Assigning them to a study also requires a valid certificate for that study. A closed site blocks either action.
 
-![The Sites page sends an assignment to Apollo Server, which checks permissions and site status before updating relationships, statuses and audit history in SQLite.](docs/architecture/overview.svg)
+[Architecture notes and sources](docs/architecture/README.md)
 
-[Trace an examiner assignment](docs/architecture/walkthrough.html) · [Architecture notes and source links](docs/architecture/README.md)
+<details>
+<summary>Static architecture diagram</summary>
 
-Download the raw HTML and open it locally in a browser. The simulation runs offline without signing in or contacting the API.
+<img src="docs/architecture/overview.svg" width="580" alt="The Sites page sends an assignment to Apollo Server, which checks permissions and site status before updating relationships, statuses and audit history in SQLite.">
+</details>
 
 ## Tech Stack
 

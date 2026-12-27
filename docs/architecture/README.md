@@ -2,7 +2,9 @@
 
 [Open the simulation](walkthrough.html) · [View the diagram](overview.svg)
 
-Download the raw HTML and open it locally. Choose **Study**, **Site only** or **Closed site**. Select any row, advance with **Next** or use **Play** and **Pause**. **Reset** restarts the selected path. Use Tab to reach the controls, arrow keys to change paths and Enter or Space to select a step. The simulation makes no requests and opens no database.
+Select a component to inspect its role and source. **Play** follows each transfer and **Pause** holds its position. With reduced motion enabled, follow the highlighted arrow and the sender and recipient named beneath it.
+
+Download the raw HTML and open it locally. Choose **Study**, **Site only** or **Closed site**. Select any row, advance with **Step** or use **Play** and **Pause**. **Reset** restarts the selected path. Use Tab to reach the controls, arrow keys to change paths and Enter or Space to select a step. The simulation makes no requests and opens no database.
 
 Source snapshot for `main` at [`dc840a5d0b333b57e2884f08ccdb28680d0cb2ac`](https://github.com/Bokka-kartik/Site-Network-Management/tree/dc840a5d0b333b57e2884f08ccdb28680d0cb2ac). Relative links follow this checkout.
 
