@@ -38,6 +38,16 @@ The application follows a simple three-layer architecture:
 
 The frontend queries the GraphQL API, sends JWTs in the Authorization header, and loads nested study/site/examiner records. The backend resolves permissions server-side before allowing mutations or restricted reads.
 
+### How examiner assignments work
+
+The Sites page uses one GraphQL mutation for two actions. Adding an examiner to a site creates a site membership. Assigning them to a study also requires a valid certificate for that study. A closed site blocks either action.
+
+![The Sites page sends an assignment to Apollo Server, which checks permissions and site status before updating relationships, statuses and audit history in SQLite.](docs/architecture/overview.svg)
+
+[Trace an examiner assignment](docs/architecture/walkthrough.html) · [Architecture notes and source links](docs/architecture/README.md)
+
+Download the raw HTML and open it locally in a browser. The simulation runs offline without signing in or contacting the API.
+
 ## Tech Stack
 
 ### Frontend
